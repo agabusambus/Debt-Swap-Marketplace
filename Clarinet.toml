@@ -1,0 +1,31 @@
+[project]
+name = 'Debt-Swap-Marketplace'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.Debt-Swap-Marketplace]
+path = 'contracts/Debt-Swap-Marketplace.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.debt-offers]
+path = 'contracts/debt-offers.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.reputation-tracker]
+path = 'contracts/reputation-tracker.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
